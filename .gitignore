@@ -1,7 +1,23 @@
+# Rust / Solana build output
 /target
+**/target
+*.so
+**/*.rs.bk
+
+# TypeScript SDK build output
 **/node_modules
 **/dist
-*.so
-# Program keypairs are secrets; never commit them.
+*.tsbuildinfo
+
+# Program keypairs and local environment files are secrets; never commit them.
 *-keypair.json
 .env*
+!.env.example
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
