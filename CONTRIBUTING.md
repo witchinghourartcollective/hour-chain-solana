@@ -16,4 +16,6 @@ Before opening a PR:
    ```
 4. Say which milestone (see README roadmap) the change supports.
 
+CI runs the same checks from [`.github/workflows/github-actions-ci.yml`](.github/workflows/github-actions-ci.yml).
+
 By contributing, you agree your contribution is licensed under `MIT OR Apache-2.0`.

@@ -22,8 +22,8 @@ conversion alone does not implement WebAuthn verification.
 2. Add contributor enrollment, identity/key rotation, recovery and revocation policy.
    A fee payer is not the contributor and must not be accepted as one.
 3. Keep Rust fmt/clippy, unit tests, SBF build, LiteSVM execution and SDK tests
-   passing. Latest observed main CI run 39819078982 succeeded; rerun these checks
-   on each candidate program. Passing CI is not deployment evidence.
+   passing. CI runs these checks from `.github/workflows/github-actions-ci.yml`.
+   Rerun them on each candidate program. Passing CI is not deployment evidence.
 4. Provision a managed deployment signer and actual program keypair/address; update
    the placeholder program ID consistently. Never commit program keypairs. Record
    cluster genesis hash, artifact digest, program ID and deployment transaction.
@@ -42,5 +42,5 @@ IBC, select and deploy compatible clients/programs/contracts and relayer(s), def
 finality/trust assumptions and show packet acknowledgement/timeout evidence. Until
 then report adapter verification and IBC verification separately.
 
-Read hOUR-Chain/docs/LIVE-READINESS.md for the full weekly plan and owner decisions.
+Read [hOUR-Chain live-readiness](https://github.com/witchinghourartcollective/hOUR-Chain/blob/main/docs/LIVE-READINESS.md) for the full weekly plan and owner decisions.
 Start on devnet, not with real rights decisions or funds.

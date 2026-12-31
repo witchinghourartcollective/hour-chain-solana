@@ -1,7 +1,7 @@
 {
   "name": "@hour-chain/solana-consent",
   "version": "0.0.1",
-  "description": "hOUR Solana Consent Kit TypeScript SDK (pre-alpha): passkey consent digests, secp256r1 precompile instructions, consent record PDAs, split payout reference math.",
+  "description": "hOUR Solana Consent Kit TypeScript SDK (pre-alpha): passkey consent digests, secp256r1 precompile instructions, consent record PDAs, split payout reference math, and SocialFi work-bound consent preparation.",
   "license": "MIT OR Apache-2.0",
   "type": "module",
   "private": true,

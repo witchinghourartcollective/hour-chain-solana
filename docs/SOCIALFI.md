@@ -14,4 +14,5 @@ The M1 contributor identifier is derived from one P-256 key; it is not a complet
 identity, recovery or credential-rotation registry. Real browser WebAuthn, deployed
 program/upgrade custody, finality and Cosmos acceptance checks remain launch gates.
 No transaction is submitted by this helper. A local app owner clicking Mark reviewed
-is not a signed collaborator agreement. See LAUNCH-GATES.md and hOUR-Chain/docs/SOCIALFI.md.
+is not a signed collaborator agreement. See [launch gates](LAUNCH-GATES.md) and
+[hOUR-Chain SocialFi boundaries](https://github.com/witchinghourartcollective/hOUR-Chain/blob/main/docs/SOCIALFI.md).

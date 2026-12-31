@@ -24,11 +24,12 @@ solana-program-error = "3"
 solana-pubkey = { version = "4", features = ["curve25519"] }
 solana-rent = "4"
 solana-sdk-ids = "3"
+# Used by the security_txt! macro in src/lib.rs. Cargo's unused_dependencies lint
+# does not see macro expansions, so it may warn even though the crate is required.
 solana-security-txt = "1.1"
 solana-sha256-hasher = "3"
 solana-system-interface = { version = "3", features = ["bincode"] }
 solana-sysvar = "4"
-
 
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))', 'cfg(feature, values("custom-heap", "custom-panic"))'] }
